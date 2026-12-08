@@ -6,6 +6,9 @@
   <action id="$LRU">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="shift o" />
   </action>
+  <action id="$Undo">
+    <keyboard-shortcut first-keystroke="ctrl slash" />
+  </action>
   <action id="AIAssistant.Editor.AskAiAssistantInEditor" />
   <action id="ActivateBookmarksToolWindow">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="b" />
