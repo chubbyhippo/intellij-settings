@@ -6,16 +6,14 @@
   <action id="$LRU">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="shift o" />
   </action>
-  <action id="$Undo">
-    <keyboard-shortcut first-keystroke="ctrl slash" />
-  </action>
   <action id="AIAssistant.Editor.AskAiAssistantInEditor" />
   <action id="ActivateBookmarksToolWindow">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="b" />
   </action>
   <action id="ActivateCommitToolWindow">
     <keyboard-shortcut first-keystroke="alt 0" />
-    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="ctrl c" />
+    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="c" />
+    <keyboard-shortcut first-keystroke="ctrl semicolon" second-keystroke="c" />
   </action>
   <action id="ActivateMavenToolWindow">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="m" />
@@ -33,7 +31,7 @@
   </action>
   <action id="ActivateStructureToolWindow">
     <keyboard-shortcut first-keystroke="alt 7" />
-    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="ctrl s" />
+    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="s" />
   </action>
   <action id="ActivateTerminalToolWindow">
     <keyboard-shortcut first-keystroke="alt f12" />
@@ -43,7 +41,7 @@
   <action id="ActivateVersionControlToolWindow">
     <keyboard-shortcut first-keystroke="alt 9" />
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="g" />
-    <keyboard-shortcut first-keystroke="ctrl x" second-keystroke="g" />
+    <keyboard-shortcut first-keystroke="ctrl semicolon" second-keystroke="g" />
   </action>
   <action id="Annotate">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="shift b" />
@@ -67,10 +65,11 @@
   <action id="CollapseAll">
     <keyboard-shortcut first-keystroke="ctrl subtract" />
     <keyboard-shortcut first-keystroke="shift alt minus" />
-    <keyboard-shortcut first-keystroke="shift ctrl minus" />
   </action>
+  <action id="CollapseBlock" />
   <action id="CollapseRegion">
     <keyboard-shortcut first-keystroke="ctrl subtract" />
+    <keyboard-shortcut first-keystroke="shift alt minus" />
   </action>
   <action id="Editor Cut">
     <keyboard-shortcut first-keystroke="shift ctrl back_space" />
@@ -102,11 +101,6 @@
   <action id="ExpandAll">
     <keyboard-shortcut first-keystroke="ctrl add" />
     <keyboard-shortcut first-keystroke="shift alt equals" />
-  </action>
-  <action id="ExpandAllRegions">
-    <keyboard-shortcut first-keystroke="shift ctrl add" />
-    <keyboard-shortcut first-keystroke="shift ctrl equals" />
-    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="s" />
   </action>
   <action id="ExpandRegion">
     <keyboard-shortcut first-keystroke="ctrl add" />
@@ -140,14 +134,6 @@
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="h" />
   </action>
   <action id="InsertLiveTemplate" />
-  <action id="IntroduceConstant">
-    <keyboard-shortcut first-keystroke="ctrl alt c" />
-    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="c" />
-  </action>
-  <action id="IntroduceVariable">
-    <keyboard-shortcut first-keystroke="ctrl alt v" />
-    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="v" />
-  </action>
   <action id="JumpToLastChange" />
   <action id="NewScratchFile">
     <keyboard-shortcut first-keystroke="shift ctrl alt insert" />
@@ -190,6 +176,10 @@
   </action>
   <action id="RunDashboard.Run">
     <keyboard-shortcut first-keystroke="shift ctrl f10" />
+  </action>
+  <action id="SelectNextOccurrence">
+    <keyboard-shortcut first-keystroke="alt j" />
+    <keyboard-shortcut first-keystroke="shift ctrl period" />
   </action>
   <action id="ShowPlugins">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="shift ctrl alt p" />
