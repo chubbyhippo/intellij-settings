@@ -83,6 +83,7 @@
   </action>
   <action id="EditorDuplicate">
     <keyboard-shortcut first-keystroke="ctrl comma" />
+    <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="d" />
   </action>
   <action id="EditorEnter">
     <keyboard-shortcut first-keystroke="enter" />
