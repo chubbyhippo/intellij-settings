@@ -109,7 +109,6 @@
   <action id="Git.Fetch">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="f" />
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="shift f" />
-    <keyboard-shortcut first-keystroke="ctrl comma" second-keystroke="f" />
   </action>
   <action id="Git.Pull">
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="shift p" />
