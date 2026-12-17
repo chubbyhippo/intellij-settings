@@ -132,6 +132,7 @@
     <keyboard-shortcut first-keystroke="shift ctrl x" second-keystroke="back_quote" />
     <keyboard-shortcut first-keystroke="alt g" second-keystroke="p" />
     <keyboard-shortcut first-keystroke="ctrl c" second-keystroke="p" />
+    <keyboard-shortcut first-keystroke="alt p" />
   </action>
   <action id="HideAllWindows">
     <keyboard-shortcut first-keystroke="shift ctrl f12" />
